@@ -1,0 +1,6 @@
+framework module coresvg {
+  umbrella header "coresvg-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,16 @@
+PODS:
+  - coresvg (0.1.0)
+
+DEPENDENCIES:
+  - coresvg (from `../`)
+
+EXTERNAL SOURCES:
+  coresvg:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  coresvg: 6509fa6146e0dcddca69e6d48bf5609a4ce39132
+
+PODFILE CHECKSUM: 0d0fbc525fab054743007737044b1f06960b6f6d
+
+COCOAPODS: 1.16.2

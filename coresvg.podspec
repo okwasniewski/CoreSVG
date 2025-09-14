@@ -9,32 +9,20 @@
 Pod::Spec.new do |s|
   s.name             = 'coresvg'
   s.version          = '0.1.0'
-  s.summary          = 'A short description of coresvg.'
-
-# This description is used to generate tags and improve search results.
-#   * Think: What does it do? Why did you write it? What is the focus?
-#   * Try to keep it short, snappy and to the point.
-#   * Write the description between the DESC delimiters below.
-#   * Finally, don't worry about the indent, CocoaPods strips it!
-
+  s.summary          = 'CoreSVG Framework to render SVG files in iOS apps.'
   s.description      = <<-DESC
-TODO: Add long description of the pod here.
+  CoreSVG Framework to render SVG files in iOS apps.
+  Exposes private API to use SVG rendering framework used by Apple to render SFSymbols.
                        DESC
 
-  s.homepage         = 'https://github.com/git/coresvg'
-  # s.screenshots     = 'www.example.com/screenshots_1', 'www.example.com/screenshots_2'
+  s.homepage         = 'https://github.com/okwasniewski/coresvg'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
   s.author           = { 'git' => 'oskarkwasniewski@icloud.com' }
-  s.source           = { :git => 'https://github.com/git/coresvg.git', :tag => s.version.to_s }
-  # s.social_media_url = 'https://twitter.com/<TWITTER_USERNAME>'
+  s.source           = { :git => 'https://github.com/okwasniewski/coresvg.git', :tag => s.version.to_s }
 
-  s.ios.deployment_target = '10.0'
+  s.ios.deployment_target = '15.0'
 
   s.source_files = 'coresvg/Classes/**/*'
-  
-  # s.resource_bundles = {
-  #   'coresvg' => ['coresvg/Assets/*.png']
-  # }
 
   # s.public_header_files = 'Pod/Classes/**/*.h'
   # s.frameworks = 'UIKit', 'MapKit'

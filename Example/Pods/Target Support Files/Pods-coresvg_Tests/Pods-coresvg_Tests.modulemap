@@ -1,0 +1,6 @@
+framework module Pods_coresvg_Tests {
+  umbrella header "Pods-coresvg_Tests-umbrella.h"
+
+  export *
+  module * { export * }
+}

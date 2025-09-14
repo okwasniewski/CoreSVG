@@ -7,6 +7,7 @@
 //
 
 #import "CORESVGViewController.h"
+#import <coresvg/CoreSVG.h>
 
 @interface CORESVGViewController ()
 
